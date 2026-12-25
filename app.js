@@ -2,7 +2,7 @@
 // Ordering for the shop. db.orders stands in for the orders table.
 function createShop(db) {
   async function checkout(cart) {
-    if (!Array.isArray(cart)) {
+    if (!Array.isArray(cart) || cart.length === 0) {
       return { status: 400, body: { error: "Your cart is empty" } };
     }
     const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
