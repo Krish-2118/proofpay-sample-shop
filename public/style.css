@@ -1,3 +1,3 @@
 body { margin: 0; padding: 16px; font-family: sans-serif; }
-#menu { width: 960px; }
+#menu { max-width: 640px; }
 #order { width: 100%; }
